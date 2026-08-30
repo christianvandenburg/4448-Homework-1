@@ -13,6 +13,11 @@ public class Creature {
         return this.name;
     }
 
+    public boolean setHealth(double damage) {
+        this.health -= damage;
+        return this.health <= 0;
+    }
+
     public double getHealth() {
         return this.health;
     }
